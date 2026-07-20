@@ -1,0 +1,101 @@
+#include<iostream>
+using namespace std;
+class Grandparent
+{
+	public:
+	void showGrandparent()
+	{
+		cout<<"this is a grandparent:"<<endl;
+			
+	}
+};
+class parent1:public Grandparent
+{
+	public:
+	void showparent1()
+	{
+		cout<<"this is the parent1:"<<endl;
+	}
+};
+class child1: public parent1
+{
+	public:
+	void showchild1()
+	{
+		cout<<"this is the child1:"<<endl;
+	}
+};
+class child2: public parent1
+{
+	public:
+	void showchild2()
+	{
+		cout<<"this is the child2:"<<endl;
+	}
+};
+class child3: public parent1
+{
+	public:
+	void showchild3()
+	{
+		cout<<"this is the child3:"<<endl;
+	}
+	}		
+};
+class parent2:public Grandparent
+{
+	public:
+	void showparent2()
+	{
+		cout<<" this is the parent2:"<<endl;
+	}
+};
+class child1: public parent2
+{
+	public:
+	void showchild1()
+	{
+		cout<<"this is the child1:"<<endl;
+	}
+};
+class child2: public parent2
+{
+	public:
+	void showchild2()
+	{
+		cout<<"this is the child2:"<<endl;
+	}
+	}		
+};
+class parent3:public Grandparent
+{
+	public:
+	void showparent3()
+	{
+		cout<<" this is the parent3:"<<endl;
+	}
+};
+class child1:public parent3
+{
+	public:
+	void showchild1()
+	{
+		cout<<" this is the child:"<<endl;
+	}
+};
+class child1: public parent3
+{
+	public:
+	void showchild1()
+	{
+		cout<<"this is the child1:"<<endl;
+	}
+	}	
+};
+int main()
+{
+	class obj;
+	obj. showparent1();
+	obj. showparent2();
+	return 0;
+}
